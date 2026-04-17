@@ -1,2 +1,4 @@
 Bonjour Git
 Nouvelle ligne
+Bonjour Git
+Bonjour Git
